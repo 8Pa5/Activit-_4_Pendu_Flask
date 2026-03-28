@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Pendu</title>
+</head>
+<body class="flex flex-col min-h-screen justify-center items-center bg-amber-200">
+    <header>
+        <h1 class="text-3xl font-bold my-8 text-amber-500 ">Jeu du Pendu</h1>
+    </header>
+    
+    <main class="flex-1">
+        <p class="text-4xl my-6 ">{{ data.mot_a_afficher }}</p>
+        <p class="text-xl my-6">Vies restantes : {{ data.vies }}</p>
+    </main>
+
+    <footer>
+
+    </footer>
+</body>
+</html>
